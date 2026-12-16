@@ -14,7 +14,7 @@ JB :
 <div class="container-narrow-right">
 {% for post in site.posts %}
   {% assign pt = post.title | downcase %}
-  {% if 'extension' == pt %}
+  {% if 'stadtmusikanten' == pt %}
 <h4><a href="{{ BASE_PATH }}{{ post.url }}"></a>Stadtmusikanten</h4>
   {% endif %}
 {% endfor %}
@@ -26,9 +26,10 @@ site specific tribute<br />
 generative 4 channel audio system, linux/odroid u3, supercollider - developed for we are founding a city 2
 <br /><br />
 
-Ausgehend von einer vorhergehenden Intervention mit 'IA-voice generator' - eine Esel Stimmgestalt im Zeitalter der AI - versammeln sich hier für 'we are founding a city' die Stadtmusikanten - eine Chimära die sich gelegentlich zu Wort meldet. Nicht mehr brauchbar für die übliche Stimmarbeit, suchen Sie nach einem Zuhause. Angelehnt an die Fabelgesellschaft früherer Wanderschaft, versuchen Sie nun hier ihr Glück einen Platz zu ergattern.
+Following on from an earlier intervention with 'IA-voice generator' – a 'donkey voice-creature' in the age of AI – the Town Musicians gather here for 'we are founding a city': a chimera that speaks up from time to time. No longer fit for the usual voice work, they are looking for a home. In the spirit of the fabled company of earlier wanderings, they now try their luck at snagging a place here.
 <br /><br />
 
+Ausgehend von einer vorhergehenden Intervention mit 'IA-voice generator' - eine Esel Stimmgestalt im Zeitalter der AI - versammeln sich hier für 'we are founding a city' die Stadtmusikanten - eine Chimära die sich gelegentlich zu Wort meldet. Nicht mehr brauchbar für die übliche Stimmarbeit, suchen sie nach einem Zuhause. Angelehnt an die Fabelgesellschaft früherer Wanderschaft, versuchen Sie nun hier ihr Glück einen Platz zu ergattern.
 </p>
 
 {% comment %}

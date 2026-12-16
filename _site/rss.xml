@@ -5,10 +5,172 @@
         <description>Tricx - Paul Gruendorfer</description>
         <link>http://tricx.github.io</link>
         <link>http://tricx.github.io</link>
-        <lastBuildDate>2026-09-03T20:22:43+02:00</lastBuildDate>
-        <pubDate>2026-09-03T20:22:43+02:00</pubDate>
+        <lastBuildDate>2026-12-16T20:31:27+01:00</lastBuildDate>
+        <pubDate>2026-12-16T20:31:27+01:00</pubDate>
         <ttl>1800</ttl>
 
+
+        <item>
+                <title>Buzz</title>
+                <description>
+&lt;div class=&quot;container-parent&quot;&gt;
+&lt;div class=&quot;container-narrow-right&quot;&gt;
+
+  
+  
+&lt;h4&gt;&lt;a href=&quot;/2026/12/16/buzz&quot;&gt;&lt;/a&gt;buzz&lt;/h4&gt;
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+
+&lt;p&gt;
+audio installation, 2026&lt;br /&gt;
+developed for the exhibition Headgames as sign CIAT, Berlin
+&lt;br /&gt;
+generative system, realtime processing pd, raspberry-pi, 4-channel paper cone dipole speaker system
+&lt;br /&gt;&lt;br /&gt;
+
+Due to the characteristics of the 4 channel dipole speaker configuration, the directionality of the sound rather appears as room reflections and create a non-locatable movement in the space. The sound source thereby seems to disappear and become more of an dissociative auditive presence. buzz follows short inputs from a open microphone and creates swirls of voice like cascades to reflect into the space.&lt;br /&gt;&lt;br /&gt;
+buzz was developed for the group exhibition Headgames as sign, CIAT with the following description: &quot;Fantasien, Wunschbilder, Utopien, Zwangsgedanken, Ängste, mentale Spiralen - eine Gruppenausstellung über das Innenleben des Denkens.&quot; - Headgames, bewegt sich im Spannungsfeld zwischen Zwang und Möglichkeit: Gedanken, die Kreise ziehen oder Risse öffnen und Bilder durchlassen, die sich ins Offene entfalten, in fragile Gegenwelten und eine Möglichkeit von Anderssein. 
+&lt;br /&gt;&lt;br /&gt;
+
+&lt;/p&gt;
+
+
+
+
+&lt;/div&gt;
+
+
+&lt;div class=&quot;container-narrow-left&quot;&gt;
+
+
+
+&lt;video controls=&quot;&quot; preload=&quot;none&quot; poster=&quot;http://localhost:4000/images/buzz_poster2.jpg&quot; width=&quot;49.5%&quot; height=&quot;auto&quot; style=&quot;float: left&quot;&gt;
+  &lt;source src=&quot;http://localhost:4000/images/buzz2_sm.mp4&quot; type=&quot;video/mp4&quot; /&gt;
+&lt;/video&gt;
+
+
+&lt;video controls=&quot;&quot; preload=&quot;none&quot; poster=&quot;http://localhost:4000/images/buzz_poster.jpg&quot; width=&quot;49.5%&quot; height=&quot;auto&quot; style=&quot;float: right&quot;&gt;
+  &lt;source src=&quot;http://localhost:4000/images/buzz_sm.mp4&quot; type=&quot;video/mp4&quot; /&gt;
+&lt;/video&gt;
+
+
+&lt;div class=&quot;clearfix&quot;&gt;&lt;/div&gt;
+&lt;p&gt;&lt;/p&gt;
+
+
+
+&lt;img src=&quot;http://localhost:4000/images/buzz_top.jpg&quot; loading=&quot;eager&quot; alt=&quot;image&quot; width=&quot;49.5%&quot; height=&quot;auto&quot; style=&quot;float: left&quot; /&gt;
+&lt;img src=&quot;http://localhost:4000/images/buzz_ayumi_sm.jpg&quot; loading=&quot;eager&quot; alt=&quot;image&quot; width=&quot;49.5%&quot; height=&quot;auto&quot; style=&quot;float: right&quot; /&gt;
+&lt;p&gt;sharing the space with Contest of Satirical by Poems, moving sculpture - ink on paper, by Ayumi Rahn&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+
+
+&lt;div class=&quot;clearfix&quot;&gt;&lt;/div&gt;
+&lt;p&gt;&lt;/p&gt;
+
+
+
+
+
+&lt;/div&gt;
+&lt;/div&gt;
+
+</description>
+                <link>http://tricx.github.io/2026/12/16/buzz</link>
+                <guid>http://tricx.github.io/2026/12/16/buzz</guid>
+                <pubDate>2026-12-16T00:00:00+01:00</pubDate>
+        </item>
 
         <item>
                 <title>Stadtmusikanten</title>
@@ -21,13 +183,16 @@
 
   
   
+&lt;h4&gt;&lt;a href=&quot;/2026/09/03/stadtmusikanten&quot;&gt;&lt;/a&gt;Stadtmusikanten&lt;/h4&gt;
+  
 
   
   
 
   
   
-&lt;h4&gt;&lt;a href=&quot;/2025/01/31/extension&quot;&gt;&lt;/a&gt;Stadtmusikanten&lt;/h4&gt;
+
+  
   
 
   
@@ -116,9 +281,10 @@ site specific tribute&lt;br /&gt;
 generative 4 channel audio system, linux/odroid u3, supercollider - developed for we are founding a city 2
 &lt;br /&gt;&lt;br /&gt;
 
-Ausgehend von einer vorhergehenden Intervention mit &apos;IA-voice generator&apos; - eine Esel Stimmgestalt im Zeitalter der AI - versammeln sich hier für &apos;we are founding a city&apos; die Stadtmusikanten - eine Chimära die sich gelegentlich zu Wort meldet. Nicht mehr brauchbar für die übliche Stimmarbeit, suchen Sie nach einem Zuhause. Angelehnt an die Fabelgesellschaft früherer Wanderschaft, versuchen Sie nun hier ihr Glück einen Platz zu ergattern.
+Following on from an earlier intervention with &apos;IA-voice generator&apos; – a &apos;donkey voice-creature&apos; in the age of AI – the Town Musicians gather here for &apos;we are founding a city&apos;: a chimera that speaks up from time to time. No longer fit for the usual voice work, they are looking for a home. In the spirit of the fabled company of earlier wanderings, they now try their luck at snagging a place here.
 &lt;br /&gt;&lt;br /&gt;
 
+Ausgehend von einer vorhergehenden Intervention mit &apos;IA-voice generator&apos; - eine Esel Stimmgestalt im Zeitalter der AI - versammeln sich hier für &apos;we are founding a city&apos; die Stadtmusikanten - eine Chimära die sich gelegentlich zu Wort meldet. Nicht mehr brauchbar für die übliche Stimmarbeit, suchen sie nach einem Zuhause. Angelehnt an die Fabelgesellschaft früherer Wanderschaft, versuchen Sie nun hier ihr Glück einen Platz zu ergattern.
 &lt;/p&gt;
 
 
@@ -181,10 +347,13 @@ Ausgehend von einer vorhergehenden Intervention mit &apos;IA-voice generator&apo
 
   
   
+&lt;h4&gt;&lt;a href=&quot;/2026/06/15/_ship&quot;&gt;&lt;/a&gt;_ship&lt;/h4&gt;
+  
 
   
   
-&lt;h4&gt;&lt;a href=&quot;/2025/01/31/extension&quot;&gt;&lt;/a&gt;_ship&lt;/h4&gt;
+
+  
   
 
   
@@ -377,7 +546,8 @@ _ship, excerpt 21.5.2026 7pm, Anneessens, Brussels[BE]:
 
   
   
-&lt;h4&gt;&lt;a href=&quot;/2025/01/31/extension&quot;&gt;&lt;/a&gt;Plapper-la-papp&lt;/h4&gt;
+
+  
   
 
   
@@ -522,6 +692,9 @@ In some cases, &apos;Plappern&apos; is used pejoratively to describe someone who
                 <description>
 &lt;div class=&quot;container-parent&quot;&gt;
 &lt;div class=&quot;container-narrow-right&quot;&gt;
+
+  
+  
 
   
   
@@ -694,6 +867,9 @@ In addition to the auditory focus on interventions with lightweight audio diffus
 
 	
 	
+
+	
+	
 &lt;h4&gt;&lt;a href=&quot;/2024/05/07/whisper&quot;&gt;&lt;/a&gt;whisper&lt;/h4&gt;
 	
 
@@ -820,6 +996,9 @@ whisper, intervention at Tsonami Festival, Valparaiso[CL], jan 15 2025:
                 <description>
 &lt;div class=&quot;container-parent&quot;&gt;
 &lt;div class=&quot;container-narrow-right&quot;&gt;
+
+	
+	
 
 	
 	
@@ -983,6 +1162,9 @@ high intensity audio modulated light frequencies, research of phantom presence i
 
 	
 	
+
+	
+	
 &lt;h4&gt;&lt;a href=&quot;/2023/04/01/iah&quot;&gt;&lt;/a&gt;I-AH Voice Generator&lt;/h4&gt;
 	
 
@@ -1097,6 +1279,9 @@ for der blöde dritte Mittwoch at Parallel Vienna&lt;br /&gt;&lt;br /&gt;
                 <description>
 &lt;div class=&quot;container-parent&quot;&gt;
 &lt;div class=&quot;container-narrow-right&quot;&gt;
+
+	
+	
 
 	
 	
@@ -1269,6 +1454,9 @@ The Sea is an extraction of a complex natural phenomenon resulting in an artific
 
 	
 	
+
+	
+	
 &lt;h4&gt;&lt;a href=&quot;/2021/01/30/popp_up_maze256&quot;&gt;&lt;/a&gt;Popp-Up-Maze 256&lt;/h4&gt;
 	
 
@@ -1377,6 +1565,9 @@ The playing area of the game is transferred to the Eduard-Popp-Hof. The warp mod
                 <description>
 &lt;div class=&quot;container-parent&quot;&gt;
 &lt;div class=&quot;container-narrow-right&quot;&gt;
+
+	
+	
 
 	
 	
@@ -1527,6 +1718,9 @@ audio recording excerpt:
                 <description>
 &lt;div class=&quot;container-parent&quot;&gt;
 &lt;div class=&quot;container-narrow-right&quot;&gt;
+
+	
+	
 
 	
 	
@@ -1711,6 +1905,9 @@ just the room recording and with less amplification:
 
 	
 	
+
+	
+	
 &lt;h4&gt;&lt;a href=&quot;/2020/10/13/unterm_pflaster_liegt_der_strand&quot;&gt;&lt;/a&gt;Unterm Pflaster liegt der Strand&lt;/h4&gt;
 	
 
@@ -1804,6 +2001,9 @@ The text is translated to latin, so it resembles often used honorable mentions o
                 <description>
 &lt;div class=&quot;container-parent&quot;&gt;
 &lt;div class=&quot;container-narrow-right&quot;&gt;
+
+	
+	
 
 	
 	
@@ -1994,6 +2194,9 @@ Reflections and Refractions of a laser that scans plastic bottles are translated
 
 	
 	
+
+	
+	
 &lt;h4&gt;&lt;a href=&quot;/2018/06/01/arcardian_gate&quot;&gt;&lt;/a&gt;Arcadian Gate&lt;/h4&gt;
 	
 
@@ -2141,6 +2344,9 @@ http://wikimapia.org/4832019/Arcadian-Gate&lt;/a&gt;
 
 	
 	
+
+	
+	
 &lt;h4&gt;&lt;a href=&quot;/2018/05/27/pigeons&quot;&gt;&lt;/a&gt;鸽子&lt;/h4&gt;
 	
 
@@ -2238,6 +2444,9 @@ Besides this interest, there is the old tradition to let pigeons fly with specia
                 <description>
 &lt;div class=&quot;container-parent&quot;&gt;
 &lt;div class=&quot;container-narrow-right&quot;&gt;
+
+	
+	
 
 	
 	
@@ -2460,6 +2669,9 @@ The project Centre and Periphery picked up this field of tension in order to dea
 
 	
 	
+
+	
+	
 &lt;h4&gt;&lt;a href=&quot;/2017/12/29/la_pica_del_gaviota&quot;&gt;&lt;/a&gt;La picá del Gaviota&lt;/h4&gt;
 	
 
@@ -2554,6 +2766,9 @@ First you have to agree, what is a “Picá”? In Chile they call “Picá” r
                 <description>
 &lt;div class=&quot;container-parent&quot;&gt;
 &lt;div class=&quot;container-narrow-right&quot;&gt;
+
+	
+	
 
 	
 	
@@ -2769,6 +2984,9 @@ Love to the beat of the show. [...]&lt;br /&gt;
 
 	
 	
+
+	
+	
 &lt;h4&gt;&lt;a href=&quot;/2017/03/02/attractor&quot;&gt;&lt;/a&gt;Attractor&lt;/h4&gt;
 	
 
@@ -2859,6 +3077,9 @@ As a site specific intervention the Attractor is built in a public space, connec
                 <description>
 &lt;div class=&quot;container-parent&quot;&gt;
 &lt;div class=&quot;container-narrow-right&quot;&gt;
+
+	
+	
 
 	
 	
@@ -3058,6 +3279,9 @@ The project AM-Feld / Soviet Noise, is a cooperation with &lt;a href=&quot;www.a
 
 	
 	
+
+	
+	
 &lt;h4&gt;&lt;a href=&quot;/2017/02/17/transient_hole&quot;&gt;&lt;/a&gt;Transient Hole (Variations)&lt;/h4&gt;
 	
 
@@ -3136,6 +3360,9 @@ Berlin, 2018&lt;br /&gt;
                 <description>
 &lt;div class=&quot;container-parent&quot;&gt;
 &lt;div class=&quot;container-narrow-right&quot;&gt;
+
+	
+	
 
 	
 	
@@ -3350,6 +3577,9 @@ in June 2015.
 
 	
 	
+
+	
+	
 &lt;h4&gt;&lt;a href=&quot;/2016/01/20/animal_voice_orchestra&quot;&gt;&lt;/a&gt;animal-voice-orchestra&lt;/h4&gt;
 	
 
@@ -3478,6 +3708,9 @@ Electronic circuits are interconnected to cause semi-natural entities, autonomou
 
 	
 	
+
+	
+	
 &lt;h4&gt;&lt;a href=&quot;/2015/12/12/faux_terrain&quot;&gt;&lt;/a&gt;Audio - Visual Performance / Faux Terrain&lt;/h4&gt;
 	
 
@@ -3531,6 +3764,9 @@ in cooperation with Claudia Larcher&lt;br /&gt;
                 <description>
 &lt;div class=&quot;container-parent&quot;&gt;
 &lt;div class=&quot;container-narrow-right&quot;&gt;
+
+	
+	
 
 	
 	
@@ -3742,6 +3978,9 @@ The robot moves around the exhibition space, orienting itself based on the event
 
 	
 	
+
+	
+	
 &lt;h4&gt;&lt;a href=&quot;/2013/12/27/pachinko&quot;&gt;&lt;/a&gt;Pachinko&lt;/h4&gt;
 	
 
@@ -3869,6 +4108,9 @@ Pachinko is played by more than 30% of the Japanese population. It is based on t
 
 	
 	
+
+	
+	
 &lt;h4&gt;&lt;a href=&quot;/2013/10/15/undefined_falling_objects&quot;&gt;&lt;/a&gt;Undefined Falling Objects&lt;/h4&gt;
 	
 
@@ -3914,6 +4156,9 @@ The film loop shows permanently turning maple seeds, in density and speed variab
                 <description>
 &lt;div class=&quot;container-parent&quot;&gt;
 &lt;div class=&quot;container-narrow-right&quot;&gt;
+
+	
+	
 
 	
 	
@@ -4140,7 +4385,21 @@ is co-founder of: &lt;a href=&quot;http://zentrale.jetzt/&quot; style=&quot;colo
 
 &lt;p&gt;&lt;br /&gt;&lt;b&gt;2026&lt;/b&gt;&lt;br /&gt;&lt;/p&gt;
 
-&lt;p&gt;tour italy, oct 6 - 15 2026&lt;br /&gt;&lt;/p&gt;
+&lt;p&gt;buzz, Headgames, sign CIAT, Berlin[DE], dec 12 2026&lt;br /&gt;&lt;/p&gt;
+
+&lt;p&gt;Stadtmusikanten, xok - Jahresendzeitschokoladenhohlkörperfestival, Theater am Werk, Vienna[AT], dec 4-5 2026&lt;br /&gt;&lt;/p&gt;
+
+&lt;p&gt;amp w/ velakexport#22, Akhet Edizioni at 76A, Naples[IT], oct 15 2026&lt;br /&gt;&lt;/p&gt;
+
+&lt;p&gt;amp w/ velakexport#22, Magma, Luca[IT], oct 12 2026&lt;br /&gt;&lt;/p&gt;
+
+&lt;p&gt;amp w/ velakexport#22, SpazioX, Treviso[IT], oct 10 2026&lt;br /&gt;&lt;/p&gt;
+
+&lt;p&gt;amp w/ velakexport#22, SonicBelligeranza, Bologna[IT], oct 8 2026&lt;br /&gt;&lt;/p&gt;
+
+&lt;p&gt;amp w/ velakexport#22, cripta747, Torino[IT], oct 7 2026&lt;br /&gt;&lt;/p&gt;
+
+&lt;p&gt;amp w/ velakexport#22, Bartibae, Innsbruck[AT], oct 6 2026&lt;br /&gt;&lt;/p&gt;
 
 &lt;p&gt;The Sea w/ Leo Peschta, Fluss, Wolkersdorf[AT], sept 5 - oct 4 2026&lt;br /&gt;&lt;/p&gt;
 
