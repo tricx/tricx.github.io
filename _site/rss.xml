@@ -5,20 +5,20 @@
         <description>Tricx - Paul Gruendorfer</description>
         <link>http://tricx.github.io</link>
         <link>http://tricx.github.io</link>
-        <lastBuildDate>2026-12-16T22:00:57+01:00</lastBuildDate>
-        <pubDate>2026-12-16T22:00:57+01:00</pubDate>
+        <lastBuildDate>2026-12-18T14:33:19+01:00</lastBuildDate>
+        <pubDate>2026-12-18T14:33:19+01:00</pubDate>
         <ttl>1800</ttl>
 
 
         <item>
-                <title>Buzz</title>
+                <title>Panel</title>
                 <description>
 &lt;div class=&quot;container-parent&quot;&gt;
 &lt;div class=&quot;container-narrow-right&quot;&gt;
 
   
   
-&lt;h4&gt;&lt;a href=&quot;/2026/12/16/buzz&quot;&gt;&lt;/a&gt;buzz&lt;/h4&gt;
+&lt;h4&gt;&lt;a href=&quot;/2026/12/16/panel&quot;&gt;&lt;/a&gt;panel&lt;/h4&gt;
   
 
   
@@ -119,29 +119,22 @@ developed for the exhibition Headgames at sign CIAT, Berlin, dec 2026
 generative system, realtime processing pd, raspberry-pi, 4-channel paper cone dipole speaker system
 &lt;br /&gt;&lt;br /&gt;
 
-Due to the characteristics of the 4 channel dipole speaker configuration, the directionality of the sound rather appears as room reflections and create a non-locatable movement in the space. The sound source thereby seems to disappear and become more of an dissociative auditive presence. buzz follows short inputs from a open microphone and creates swirls of voice like cascades to reflect into the space.&lt;br /&gt;&lt;br /&gt;
-buzz was developed for the group exhibition Headgames at sign CIAT: &quot;Fantasien, Wunschbilder, Utopien, Zwangsgedanken, Ängste, mentale Spiralen - eine Gruppenausstellung über das Innenleben des Denkens.&quot; - Headgames, bewegt sich im Spannungsfeld zwischen Zwang und Möglichkeit: Gedanken, die Kreise ziehen oder Risse öffnen und Bilder durchlassen, die sich ins Offene entfalten, in fragile Gegenwelten und eine Möglichkeit von Anderssein. 
+Due to the characteristics of the 4 channel dipole speaker configuration, the directionality of the sound rather appears as room reflections and create a non-locatable movement in the space. The sound source thereby seems to disappear and become more of an dissociative auditive presence. panel follows short inputs from a open microphone and creates swirls of voice like cascades to reflect into the space.&lt;br /&gt;&lt;br /&gt;
+panel was developed for the group exhibition Headgames at sign CIAT: &quot;Fantasien, Wunschbilder, Utopien, Zwangsgedanken, Ängste, mentale Spiralen - eine Gruppenausstellung über das Innenleben des Denkens.&quot; - Headgames, bewegt sich im Spannungsfeld zwischen Zwang und Möglichkeit: Gedanken, die Kreise ziehen oder Risse öffnen und Bilder durchlassen, die sich ins Offene entfalten, in fragile Gegenwelten und eine Möglichkeit von Anderssein. 
 &lt;br /&gt;&lt;br /&gt;
-
 &lt;/p&gt;
-
-
-
-
 &lt;/div&gt;
 
 
 &lt;div class=&quot;container-narrow-left&quot;&gt;
 
-
-
-&lt;video controls=&quot;&quot; preload=&quot;none&quot; poster=&quot;http://localhost:4000/images/buzz_poster2.jpg&quot; width=&quot;49.5%&quot; height=&quot;auto&quot; style=&quot;float: left&quot;&gt;
-  &lt;source src=&quot;http://localhost:4000/images/buzz2_sm.mp4&quot; type=&quot;video/mp4&quot; /&gt;
+&lt;video controls=&quot;&quot; preload=&quot;none&quot; poster=&quot;http://localhost:4000/images/panel_poster2.jpg&quot; width=&quot;49.5%&quot; height=&quot;auto&quot; style=&quot;float: left&quot;&gt;
+  &lt;source src=&quot;http://localhost:4000/images/panel2_sm.mp4&quot; type=&quot;video/mp4&quot; /&gt;
 &lt;/video&gt;
 
 
-&lt;video controls=&quot;&quot; preload=&quot;none&quot; poster=&quot;http://localhost:4000/images/buzz_poster.jpg&quot; width=&quot;49.5%&quot; height=&quot;auto&quot; style=&quot;float: right&quot;&gt;
-  &lt;source src=&quot;http://localhost:4000/images/buzz_sm.mp4&quot; type=&quot;video/mp4&quot; /&gt;
+&lt;video controls=&quot;&quot; preload=&quot;none&quot; poster=&quot;http://localhost:4000/images/panel_poster3.jpg&quot; width=&quot;49.5%&quot; height=&quot;auto&quot; style=&quot;float: right&quot;&gt;
+  &lt;source src=&quot;http://localhost:4000/images/panel_sm.mp4&quot; type=&quot;video/mp4&quot; /&gt;
 &lt;/video&gt;
 
 
@@ -149,9 +142,8 @@ buzz was developed for the group exhibition Headgames at sign CIAT: &quot;Fantas
 &lt;p&gt;&lt;/p&gt;
 
 
-
-&lt;img src=&quot;http://localhost:4000/images/buzz_top.jpg&quot; loading=&quot;eager&quot; alt=&quot;image&quot; width=&quot;49.5%&quot; height=&quot;auto&quot; style=&quot;float: left&quot; /&gt;
-&lt;img src=&quot;http://localhost:4000/images/buzz_ayumi_sm.jpg&quot; loading=&quot;eager&quot; alt=&quot;image&quot; width=&quot;49.5%&quot; height=&quot;auto&quot; style=&quot;float: right&quot; /&gt;
+&lt;img src=&quot;http://localhost:4000/images/panel_top.jpg&quot; loading=&quot;eager&quot; alt=&quot;image&quot; width=&quot;49.5%&quot; height=&quot;auto&quot; style=&quot;float: left&quot; /&gt;
+&lt;img src=&quot;http://localhost:4000/images/panel_ayumi_sm.jpg&quot; loading=&quot;eager&quot; alt=&quot;image&quot; width=&quot;49.5%&quot; height=&quot;auto&quot; style=&quot;float: right&quot; /&gt;
 &lt;p&gt;sharing the space with Contest of Satirical by Poems, moving sculpture - ink on paper, by Ayumi Rahn&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
 
@@ -167,8 +159,8 @@ buzz was developed for the group exhibition Headgames at sign CIAT: &quot;Fantas
 &lt;/div&gt;
 
 </description>
-                <link>http://tricx.github.io/2026/12/16/buzz</link>
-                <guid>http://tricx.github.io/2026/12/16/buzz</guid>
+                <link>http://tricx.github.io/2026/12/16/panel</link>
+                <guid>http://tricx.github.io/2026/12/16/panel</guid>
                 <pubDate>2026-12-16T00:00:00+01:00</pubDate>
         </item>
 
@@ -4387,7 +4379,7 @@ is co-founder of: &lt;a href=&quot;http://zentrale.jetzt/&quot; style=&quot;colo
 
 &lt;p&gt;&lt;br /&gt;&lt;b&gt;2026&lt;/b&gt;&lt;br /&gt;&lt;/p&gt;
 
-&lt;p&gt;buzz, Headgames, sign CIAT, Berlin[DE], dec 12 2026&lt;br /&gt;&lt;/p&gt;
+&lt;p&gt;panel, Headgames, sign CIAT, Berlin[DE], dec 12 2026&lt;br /&gt;&lt;/p&gt;
 
 &lt;p&gt;Stadtmusikanten, xok - Jahresendzeitschokoladenhohlkörperfestival, Theater am Werk, Vienna[AT], dec 4-5 2026&lt;br /&gt;&lt;/p&gt;
 
